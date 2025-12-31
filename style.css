@@ -1,0 +1,68 @@
+body {
+    font-family: Arial, sans-serif;
+    padding: 20px;
+    background: #f0f0f0;
+}
+
+h1 {
+    text-align: center;
+    color: #2c3e50;
+}
+
+.controls {
+    text-align: center;
+    margin: 10px 0;
+}
+
+.dropzone {
+    width: 80%;
+    height: 200px;
+    margin: 20px auto;
+    border: 3px dashed #3498db;
+    border-radius: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 18px;
+    color: #7f8c8d;
+    background-color: #ecf0f1;
+    cursor: pointer;
+}
+
+.dropzone.active {
+    background-color: #d5f4e6;
+    border-color: #27ae60;
+}
+
+.buttons {
+    text-align: center;
+    margin: 20px 0;
+}
+
+button {
+    padding: 10px 20px;
+    margin: 0 10px;
+    background-color: #3498db;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #2980b9;
+}
+
+#preview {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+    margin-top: 20px;
+}
+
+#preview img {
+    width: 150px;
+    height: auto;
+    border: 1px solid #ccc;
+}

@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GreenScreenRemover</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>🟢 GreenScreenRemover — Batch Remove Green Background</h1>
+
+    <div class="controls">
+        <label for="tolerance">Toleransi Hijau: </label>
+        <input type="range" id="tolerance" min="0" max="100" value="50">
+        <span id="tolerance-value">50</span>
+    </div>
+
+    <div class="dropzone" id="dropzone">
+        Drag & Drop Gambar Di Sini
+    </div>
+
+    <div class="buttons">
+        <button id="process-btn" onclick="processImages()">Proses Semua!</button>
+        <button id="clear-btn" onclick="clearImages()">Bersihkan</button>
+    </div>
+
+    <div id="preview"></div>
+
+    <!-- Library ZIP -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jszip/3.10.1/jszip.min.js"></script>
+    <!-- OpenCV.js -->
+    <script async src="opencv.js" onload="onOpenCvReady();" onerror="console.error('OpenCV.js gagal dimuat')"></script>
+    <script src="script.js"></script>
+</body>
+</html>
